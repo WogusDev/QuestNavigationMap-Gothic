@@ -1,5 +1,7 @@
 **Deutsch** | [English](README.md)
 
+**⬇️ [Download: Releases](https://github.com/WogusDev/QuestNavigationMap-Gothic/releases)**
+
 # Wogus_QuestNavigationMap
 
 ## Inhaltsverzeichnis
@@ -203,7 +205,7 @@ Das Plugin hat eine vollständige Gamepad-Unterstützung, die auf dem Plugin zGa
 |---|---|---|
 | Große Karte öffnen | `M` | Rechter Stick (Klick) + Steuerkreuz links |
 | Quest Log öffnen | `J` | Rechter Stick (Klick) + Steuerkreuz rechts |
-| Minimap umschalten (explorativ / klassisch) | `STRG` + `K` | Rechter Stick (Klick) + Steuerkreuz oben |
+| Minimap umschalten | `STRG` + `K` | Rechter Stick (Klick) + Steuerkreuz oben |
 | Navigationsmarker (Flagge) setzen | `STRG` + `1` | – |
 | Positionsmarker setzen | `STRG` + `2` … `8` | – |
 | Marker-Menü | `P` | `LT` |

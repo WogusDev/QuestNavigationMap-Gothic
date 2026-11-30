@@ -1,5 +1,7 @@
 [Deutsch](README.de.md) | **English**
 
+**⬇️ [Download: Releases](https://github.com/WogusDev/QuestNavigationMap-Gothic/releases)**
+
 # Wogus_QuestNavigationMap
 
 ## Table of Contents
@@ -59,11 +61,11 @@ Compatibility with other Ninja/Union plugins is likely, though not guaranteed. I
 
 The plugin supports two kinds of minimap.
 
-**Exploratory Minimap:**
+**Explorative Minimap:**
 
-| ![Exploratory Minimap, compass only](docs/img/IMG01a_ExpMinimap.png) | ![Exploratory Minimap](docs/img/IMG01b_ExpMinimap.png) |
+| ![Explorative Minimap, compass only](docs/img/IMG01a_ExpMinimap.png) | ![Explorative Minimap](docs/img/IMG01b_ExpMinimap.png) |
 |:---:|:---:|
-| *Exploratory Minimap, compass only* | *Exploratory Minimap* |
+| *Explorative Minimap, compass only* | *Explorative Minimap* |
 
 In its default view it corresponds to a classic strip compass that can be extended at the push of a button by a forward-facing minimap. This minimap only shows the most important information in the immediate vicinity.
 
@@ -77,7 +79,7 @@ A fully configurable minimap that shows a wide range of information about the pl
 
 The options offer numerous settings for the minimap. It is recommended to play around with these settings until you have found the view that best supports your own game.
 
-The Exploratory Minimap is aimed more at players who only want a little help.
+The Explorative Minimap is aimed more at players who only want a little help.
 
 The Classic Minimap is aimed at players who are used to this feature from modern games and want more info about their surroundings.
 
@@ -205,7 +207,7 @@ The plugin has full gamepad support, which builds on the zGamepad plugin by Grat
 |---|---|---|
 | Open large map | `M` | Right stick (click) + D-pad left |
 | Open quest log | `J` | Right stick (click) + D-pad right |
-| Toggle minimap (exploratory / classic) | `CTRL` + `K` | Right stick (click) + D-pad up |
+| Toggle minimap | `CTRL` + `K` | Right stick (click) + D-pad up |
 | Set navigation marker (flag) | `CTRL` + `1` | – |
 | Set position marker | `CTRL` + `2` … `8` | – |
 | Marker menu | `P` | `LT` |
